@@ -1,0 +1,21 @@
+Amir Dedefo — long-form and short-form video editing portfolio.
+
+Hero portrait: user-supplied photograph of Amir Dedefo.
+
+Video covers: retrieved from the public Google Drive links supplied by the user.
+Videos play from the original Google Drive files, without demo or stock clips.
+Challenge cover: actual video frame at 00:08.
+Lamlak cover: actual video frame at 00:20.
+
+Long-form portfolio:
+https://drive.google.com/file/d/1UVJodAUaUbkOXnQDeJ2baztwlm2QMX7P/view
+https://drive.google.com/file/d/15RTncHf5ZvdwqMbLxT0ifxdq_9okiNK5/view
+https://drive.google.com/file/d/1fzKO4YkoydABvCWXrPxZ3Z8beI96FP26/view
+
+Short-form portfolio:
+https://drive.google.com/file/d/1jEyQB47w6imsQe69Oovam7FM12tvFKRU/view
+https://drive.google.com/file/d/18hKNjI4AHlcrwDu-jY1nFIdgHsEGwJqH/view
+
+The repeated short-form link supplied by the user is displayed only once.
+
+Fonts: DM Sans and Space Mono, available under the SIL Open Font License.
