@@ -4,6 +4,8 @@ build/
 .cache/
 .env*
 .vite/
+.vercel/
+package-lock.json
 vite.config.*.timestamp-*
 *.tsbuildinfo
 *-debug.log*
