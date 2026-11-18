@@ -1,5 +1,9 @@
 {
+  "title": "Amir Dedefo — Video Editor",
   "description": "Amir Dedefo — Video editor portfolio showcasing creative work, editing style, and professional services to help creators attract clients and collaborators.",
+  "icons": {
+    "icon": "/favicon.png"
+  },
   "robots": {
     "index": true
   },

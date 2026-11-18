@@ -15,7 +15,8 @@ export type IconName =
   | "copy"
   | "film"
   | "mail"
-  | "globe";
+  | "globe"
+  | "logo";
 
 export function Icon({ name, className = "" }: { name: IconName; className?: string }) {
   const paths: Record<IconName, ReactNode> = {
@@ -64,6 +65,14 @@ export function Icon({ name, className = "" }: { name: IconName; className?: str
         <circle cx="12" cy="12" r="9" />
         <ellipse cx="12" cy="12" rx="4" ry="9" />
         <path d="M3 12h18" />
+      </>
+    ),
+    logo: (
+      <>
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="currentColor" strokeWidth="1.5" />
+        <path d="M6.5 17L11 7l4.5 10" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M8 13.5h5.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        <path d="M12 8l6 4-6 4V8z" fill="currentColor" stroke="currentColor" strokeWidth="1" strokeLinejoin="round" />
       </>
     ),
   };

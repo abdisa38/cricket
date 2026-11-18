@@ -88,8 +88,8 @@ export const longFormDurations = [
   { id: "45-60", label: "45–60 min", rates: { Basic: 12000, Standard: 16000, Premium: 22000 } },
 ] as const;
 
-// Only editing-related add-ons are shown; thumbnail design remains outside the portfolio’s scope.
 export const editingAddOns = [
+  { name: "YouTube thumbnail", price: "300–500" },
   { name: "Custom intro/outro", price: "800–1,500" },
   { name: "Additional aspect ratio", price: "200–300" },
   { name: "Additional subtitles", price: "300–600" },

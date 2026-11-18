@@ -177,7 +177,10 @@ export default function App() {
             onClick={() => setMenuOpen(false)}
             aria-label="Amir Dedefo home"
           >
-            Amir Dedefo
+            <span className="wordmark-logo">
+              <Icon name="logo" />
+            </span>
+            <span className="wordmark-text">Amir Dedefo</span>
           </Link>
           <nav
             className={`main-nav ${menuOpen ? "is-open" : ""}`}
@@ -571,7 +574,10 @@ export default function App() {
           <div className="footer-top">
             <div>
               <Link className="wordmark" to="/#home">
-                Amir Dedefo
+                <span className="wordmark-logo">
+                  <Icon name="logo" />
+                </span>
+                <span className="wordmark-text">Amir Dedefo</span>
               </Link>
               <p>
                 Turning moments into stories.

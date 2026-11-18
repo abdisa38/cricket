@@ -250,13 +250,30 @@
 }
 .wordmark {
   display: inline-flex;
-  align-items: flex-start;
+  align-items: center;
   white-space: nowrap;
   font-size: 23px;
   font-weight: 750;
   letter-spacing: -1.15px;
 }
-.wordmark > span {
+.wordmark-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 9px;
+  color: #bcff54;
+  line-height: 1;
+}
+.wordmark-logo .icon {
+  width: 24px;
+  height: 24px;
+}
+.wordmark-text {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+.wordmark > span:not(.wordmark-logo):not(.wordmark-text) {
   font-size: 10px;
   margin-left: 3px;
   margin-top: 1px;
