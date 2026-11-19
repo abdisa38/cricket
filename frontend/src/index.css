@@ -753,6 +753,10 @@
   gap: 30px 24px;
   min-height: 250px;
 }
+.project-grid.is-long-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+}
 .project-group + .project-group {
   margin-top: 48px;
 }
@@ -775,9 +779,10 @@
   color: #718c9a;
 }
 .project-grid.is-short-form {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 640px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 980px;
   margin-inline: auto;
+  gap: 28px 20px;
 }
 .is-long-form .project-image {
   aspect-ratio: 16 / 9;
