@@ -6,7 +6,7 @@
   "packageManager": "pnpm@10.34.3",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node -e \"const fs=require('fs'); fs.copyFileSync('dist/index.html','dist/404.html'); fs.copyFileSync('dist/index.html','dist/contact.html');\"",
     "preview": "vite preview",
     "format": "oxfmt"
   },
