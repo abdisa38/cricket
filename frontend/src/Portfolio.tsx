@@ -17,17 +17,18 @@ const navItems = [
 ];
 
 const services = [
-  {
-    title: "Short Form Video",
-    number: "01",
-    tag: "REELS / TIKTOK / SHORTS",
-    text: "Bite-sized, high-impact edits made to stop the scroll. Engaging storytelling, dynamic captions, and precise pacing that pack a punch within seconds.",
-  },
+  
   {
     title: "Long Form Video",
     number: "02",
     tag: "YOUTUBE / PODCASTS / STORIES",
     text: "From the first hook to the final frame. Thoughtful edits, seamless transitions, and immersive sound that keep your audience watching.",
+  },
+  {
+    title: "Short Form Video",
+    number: "01",
+    tag: "REELS / TIKTOK / SHORTS",
+    text: "Bite-sized, high-impact edits made to stop the scroll. Engaging storytelling, dynamic captions, and precise pacing that pack a punch within seconds.",
   },
 ];
 
