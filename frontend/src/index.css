@@ -423,6 +423,8 @@
   height: 100%;
   object-fit: contain;
   object-position: right bottom;
+  -webkit-mask-image: radial-gradient(ellipse 92% 92% at 50% 50%, black 50%, transparent 85%);
+  mask-image: radial-gradient(ellipse 92% 92% at 50% 50%, black 50%, transparent 85%);
 }
 .hero-shade {
   position: absolute;

@@ -134,7 +134,7 @@ export default function ContactPage() {
             </div>
             <div className="contact-portrait-strip">
               <img
-                src="/media/amir-dedefo-portrait.jpg"
+                src="/media/amir-dedefo-portrait.png"
                 alt="Amir Dedefo, video editor"
                 loading="lazy"
               />

@@ -246,7 +246,7 @@ export default function App() {
               <div className="light-beam beam-two" />
               <div className="hero-portrait">
                 <img
-                  src="/media/amir-dedefo-portrait.jpg"
+                  src="/media/amir-dedefo-portrait.png"
                   alt="Amir Dedefo, long-form and short-form video editor, wearing headphones against a teal-lit background"
                   fetchPriority="high"
                 />
