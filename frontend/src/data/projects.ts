@@ -20,6 +20,15 @@ export const projects: Project[] = [
     duration: "01:26",
   },
   {
+    id: "1VZqFwOgFBZLh29S2t4DFpjDIhmE-VlqN",
+    title: "Sell Product — Long-form Edit",
+    category: "Long form",
+    image: "/media/long-form-04.webp",
+    filename: "sell product.mp4",
+    overview:
+      "A compelling product presentation edit combining dynamic pacing, visual storytelling, and clear value proposition.",
+  },
+  {
     id: "15RTncHf5ZvdwqMbLxT0ifxdq_9okiNK5",
     title: "Challenge — Long-form Edit",
     category: "Long form",
@@ -38,6 +47,15 @@ export const projects: Project[] = [
     overview:
       "An on-camera story supported by animated timelines and visual sequences that make the details clear.",
     duration: "01:20",
+  },
+  {
+    id: "19EBuWazmoPJPc9K4Ipqpckv2GZDjXvJC",
+    title: "How to Get Clients — Short-form Edit",
+    category: "Short form",
+    image: "/media/short-form-03.webp",
+    filename: "how to get client.mp4",
+    overview:
+      "A high-retention vertical short-form edit built with punchy cuts, engaging captions, and scroll-stopping flow.",
   },
   {
     id: "1jEyQB47w6imsQe69Oovam7FM12tvFKRU",

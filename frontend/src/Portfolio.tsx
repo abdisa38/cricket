@@ -367,8 +367,8 @@ export default function App() {
                         </h3>
                         <span>
                           {category === "Long form"
-                            ? "03 FILMS / THE FULL STORY"
-                            : "02 EDITS / STRAIGHT TO THE POINT"}
+                            ? `0${projects.filter((p) => p.category === "Long form").length} FILMS / THE FULL STORY`
+                            : `0${projects.filter((p) => p.category === "Short form").length} EDITS / STRAIGHT TO THE POINT`}
                         </span>
                       </div>
                       <div
